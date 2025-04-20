@@ -1,5 +1,5 @@
 1. Overview
-GreenGrow is a mobile application built for farmers and urban gardeners. It provides easy-to-follow plant-growing guides and a marketplace to purchase seeds and tools. The goal is to simplify agriculture through digital support, promoting better yields and sustainable practices.
+FarmOwn is a mobile application built for farmers and urban gardeners. It provides easy-to-follow plant-growing guides and a marketplace to purchase seeds and tools. The goal is to simplify agriculture through digital support, promoting better yields and sustainable practices.
 
 2. Goals
 Provide clear, step-by-step crop and plant-growing guidance.
