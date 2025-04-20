@@ -1,9 +1,6 @@
 # C4 Level 1: Context Diagram
 
-* +----------------+                  +--------------------+
-* |     Users      |  ←→ Mobile App ←→|   Firebase Backend  |
-* | (Farmers, etc.)|                  | (Auth, Firestore)   |
-* +----------------+                  +--------------------+
+Users(Farmers, etc. ) | <--> mobile app <--> | Firebase Backend (Auth, Firestore)
 
 * Explanation:
 
