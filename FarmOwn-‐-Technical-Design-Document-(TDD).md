@@ -3,7 +3,7 @@
 
 FarmOwn is a android mobile app (built in React Native) connected to Firebase services to provide plant-growing guidance and a simple agricultural marketplace. It emphasizes usability, real-time data access, and scalability.
 
-2. System Architecture (C4 Model)
+# 2. System Architecture (C4 Model)
 
 ## Level 1 - Context
 
