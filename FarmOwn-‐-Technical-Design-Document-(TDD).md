@@ -49,20 +49,20 @@ seeds/
 # 5. Development Workflow
 
 * GitHub repository with main branch
-* PR-based workflow with branch protection and reviews
 * Issue templates for bugs/features
 * GitHub Projects for planning and tracking
+
 * CI/CD pipeline using GitHub Actions:
-* Lint checks
-* Unit/widget testing
-* React Native builds
+* * Lint checks
+* * Unit/widget testing
+* * React Native builds
 
 # 6. CI/CD Pipeline
 
 ## * GitHub Actions Pipeline
 
-* build	        Pull dependencies, run tests, build app
-* test	        Run unit and widget tests
+* build	   --     Pull dependencies, run tests, build app
+* test	   --     Run unit and widget tests
 
 # 7. Security
 
@@ -70,7 +70,7 @@ seeds/
 * Firebase Firestore rules to control read/write access
 * Role-based access planned for future (seller/admin)
 
-8. Limitations
+# 8. Limitations
 
 * No payment or order flow
 * Basic seller view
